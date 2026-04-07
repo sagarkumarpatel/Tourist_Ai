@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Bali Beach Escape",
+    "country": "Indonesia",
+    "city": "Bali",
+    "location": "Uluwatu",
+    "description": "Clifftop beaches and warm lagoons perfect for sunset lovers.",
+    "rating": 4.7,
+    "features": ["beach", "adventure"],
+    "imageUrl": "https://picsum.photos/seed/bali/800/600"
+  },
+  {
+    "name": "Swiss Alpine Peaks",
+    "country": "Switzerland",
+    "city": "Zermatt",
+    "location": "Matterhorn region",
+    "description": "Snowy hikes, alpine views, and cozy mountain villages.",
+    "rating": 4.9,
+    "features": ["mountain", "adventure"],
+    "imageUrl": "https://picsum.photos/seed/swiss/800/600"
+  },
+  {
+    "name": "Kyoto Culture Trail",
+    "country": "Japan",
+    "city": "Kyoto",
+    "location": "Gion",
+    "description": "Temples, lantern-lit alleys, and traditional tea houses.",
+    "rating": 4.8,
+    "features": ["culture", "city"],
+    "imageUrl": "https://picsum.photos/seed/kyoto/800/600"
+  },
+  {
+    "name": "Santorini Sunset",
+    "country": "Greece",
+    "city": "Oia",
+    "location": "Caldera cliffs",
+    "description": "Whitewashed streets and iconic sunsets over the Aegean.",
+    "rating": 4.6,
+    "features": ["beach", "city"],
+    "imageUrl": "https://picsum.photos/seed/santorini/800/600"
+  },
+  {
+    "name": "Patagonia Glacier Trek",
+    "country": "Argentina",
+    "city": "El Calafate",
+    "location": "Perito Moreno",
+    "description": "Ice fields, glacier treks, and bold adventure routes.",
+    "rating": 4.9,
+    "features": ["mountain", "adventure"],
+    "imageUrl": "https://picsum.photos/seed/patagonia/800/600"
+  },
+  {
+    "name": "Dubai Skyline Lights",
+    "country": "UAE",
+    "city": "Dubai",
+    "location": "Downtown",
+    "description": "Skyline views, luxury shopping, and desert escapes.",
+    "rating": 4.5,
+    "features": ["city"],
+    "imageUrl": "https://picsum.photos/seed/dubai/800/600"
+  }
+]
