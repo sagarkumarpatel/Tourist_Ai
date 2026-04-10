@@ -124,6 +124,19 @@ export async function loginUser({ email, password }) {
   return response.json();
 }
 
+export async function googleLogin(credential, mode = "login") {
+  const response = await fetch(`${userServiceUrl}/auth/google-login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ credential, mode }),
+  });
+  if (!response.ok) {
+    const payload = await response.json().catch(() => ({}));
+    throw new Error(payload.message || "Google login failed");
+  }
+  return response.json();
+}
+
 export async function refreshUser(token) {
   const response = await fetch(`${userServiceUrl}/auth/me`, {
     headers: { Authorization: `Bearer ${token}` },
