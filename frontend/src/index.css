@@ -237,6 +237,50 @@ body {
   margin-top: 1.5rem;
 }
 
+.auth-card {
+  max-width: 520px;
+  margin: 1.5rem auto 0;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 12px 28px rgba(15, 26, 31, 0.08);
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+}
+
+.divider {
+  font-size: 0.85rem;
+  color: #57707a;
+}
+
+.password-field {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.toggle-button {
+  border: 1px solid #dde5e2;
+  background: white;
+  border-radius: 10px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-toggle {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #57707a;
+}
+
+.auth-toggle a {
+  color: #0f1a1f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .upload-card {
   background: white;
   border-radius: 20px;
